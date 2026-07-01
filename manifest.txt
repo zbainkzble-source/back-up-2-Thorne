@@ -1,0 +1,2 @@
+Main-Class: Thornebackend
+Class-Path: lib/jnativehook-2.2.2.jar
